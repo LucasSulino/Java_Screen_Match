@@ -11,7 +11,6 @@ public class Loop {
             System.out.println("Diga sua avaliação do filme ");
             nota = leitura.nextDouble();
             media += nota;
-
         }
         System.out.println("Media de avaliação" + media/3);
 
