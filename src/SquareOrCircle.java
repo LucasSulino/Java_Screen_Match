@@ -38,10 +38,10 @@ public class SquareOrCircle {
                     double area = pi * Math.pow(raio, 2);
                     double circunferencia = diametro * pi;
                     System.out.println("----------------------------");
-                    System.out.println(String.format("Raio: %.2f", raio));
-                    System.out.println(String.format("Diametro: %.2f", diametro));
-                    System.out.println(String.format("Área: %.2f", area));
-                    System.out.println(String.format("Circunferencia: %.2f", circunferencia));
+                    System.out.printf("Raio: %.2f%n", raio);
+                    System.out.printf("Diametro: %.2f%n", diametro);
+                    System.out.printf("Área: %.2f%n", area);
+                    System.out.printf("Circunferencia: %.2f%n", circunferencia);
                     System.out.println("---------------------------- ");
                 } else if (circleChoice == 2) {
                     double diametro = 0;
@@ -52,10 +52,10 @@ public class SquareOrCircle {
                     double area = pi * Math.pow(raio, 2);
                     double circunferencia = diametro * pi;
                     System.out.println("----------------------------");
-                    System.out.println(String.format("Raio: %.2f", raio));
-                    System.out.println(String.format("Diametro: %.2f", diametro));
-                    System.out.println(String.format("Área: %.2f", area));
-                    System.out.println(String.format("Circunferencia: %.2f", circunferencia));
+                    System.out.printf("Raio: %.2f%n", raio);
+                    System.out.printf("Diametro: %.2f%n", diametro);
+                    System.out.printf("Área: %.2f%n", area);
+                    System.out.printf("Circunferencia: %.2f%n", circunferencia);
                     System.out.println("---------------------------- ");
                 } else if (circleChoice == 3) {
                     double circunferencia = 0;
@@ -66,10 +66,10 @@ public class SquareOrCircle {
                     double raio = diametro / 2;
                     double area = pi * Math.pow(raio, 2);
                     System.out.println("----------------------------");
-                    System.out.println(String.format("Raio: %.2f", raio));
-                    System.out.println(String.format("Diametro: %.2f", diametro));
-                    System.out.println(String.format("Área: %.2f", area));
-                    System.out.println(String.format("Circunferencia: %.2f", circunferencia));
+                    System.out.printf("Raio: %.2f%n", raio);
+                    System.out.printf("Diametro: %.2f%n", diametro);
+                    System.out.printf("Área: %.2f%n", area);
+                    System.out.printf("Circunferencia: %.2f%n", circunferencia);
                     System.out.println("---------------------------- ");
                 } else if (circleChoice == 4) {
                     double area = 0;
@@ -80,10 +80,10 @@ public class SquareOrCircle {
                     double diametro = raio * 2;
                     double circunferencia = diametro * pi;
                     System.out.println("----------------------------");
-                    System.out.println(String.format("Raio: %.2f", raio));
-                    System.out.println(String.format("Diametro: %.2f", diametro));
-                    System.out.println(String.format("Área: %.2f", area));
-                    System.out.println(String.format("Circunferencia: %.2f", circunferencia));
+                    System.out.printf("Raio: %.2f%n", raio);
+                    System.out.printf("Diametro: %.2f%n", diametro);
+                    System.out.printf("Área: %.2f%n", area);
+                    System.out.printf("Circunferencia: %.2f%n", circunferencia);
                     System.out.println("---------------------------- ");
                 } else {
                     System.out.println("Escolha um valor válido");
